@@ -64,8 +64,6 @@ Software and AI engineer with 6+ years shipping production software. Laravel and
 | 2019 – 2020 | **Benx Technologies** · Developer | Built client websites and apps in Laravel and PHP. |
 | 2019 – 2020 | **Coriftech Solutions** · Programming Faculty & Web Developer | Taught Python and PHP to interns and junior developers, and built internal tools. |
 
-**Education:** HND Computer Science, Delta State Polytechnic, Ogwashi-Uku (2020 – 2022)
-
 ---
 
 ## Tools I reach for
